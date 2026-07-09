@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reseñas — ModoBoom</title>
+  <meta name="description" content="Análisis detallados de cursos en Hotmart. Te decimos qué vale la pena y qué no." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/output.css" />
+</head>
+<body class="bg-ink-900 antialiased" data-page="resenas">
+
+  <div id="site-header"></div>
+
+  <main>
+    <section class="px-6 pt-16 pb-10 text-center">
+      <h1 class="reveal text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight">Reseñas honestas de cursos online</h1>
+      <p class="reveal text-neutral-400 mt-4 max-w-2xl mx-auto" style="transition-delay:100ms">Análisis detallados de cursos en Hotmart. Te decimos qué vale la pena y qué no.</p>
+    </section>
+
+    <section class="px-6 pb-10">
+      <div id="filter-pills" class="max-w-4xl mx-auto flex flex-wrap justify-center gap-3">
+        <button data-filter="todos" class="pill pill-active">Todos</button>
+        <button data-filter="ia" class="pill pill-inactive">IA</button>
+        <button data-filter="marketing" class="pill pill-inactive">Marketing</button>
+        <button data-filter="negocios" class="pill pill-inactive">Negocios</button>
+        <button data-filter="afiliados" class="pill pill-inactive">Afiliados</button>
+      </div>
+    </section>
+
+    <section class="px-6 pb-24">
+      <div id="card-grid" class="max-w-6xl mx-auto grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+        <!-- Card 1 -->
+        <article data-category="ia" class="reveal card overflow-hidden flex flex-col">
+          <div class="h-44 relative overflow-hidden bg-gradient-to-br from-indigo-950 via-purple-950 to-ink-900 flex items-center justify-center">
+            <div class="absolute inset-0 opacity-20" style="background-image:radial-gradient(circle at 20% 30%, #818cf8 1px, transparent 1px), radial-gradient(circle at 70% 60%, #a78bfa 1px, transparent 1px); background-size:26px 26px;"></div>
+            <span class="text-indigo-300/70" data-icon="cpu"></span>
+          </div>
+          <div class="p-5 flex flex-col flex-1">
+            <div class="flex items-center justify-between mb-3">
+              <span class="inline-flex items-center px-2.5 py-1 rounded text-xs font-bold uppercase tracking-wide bg-brand-500/15 text-brand-400">IA</span>
+              <span class="inline-flex items-center gap-1 text-sm font-semibold text-brand-400"><span data-icon="star" class="text-brand-500"></span>9.2/10</span>
+            </div>
+            <h3 class="text-white font-bold text-lg leading-snug mb-2 line-clamp-2">VENDE + INTELIGENCIA ARTIFICIAL: El Curso que…</h3>
+            <p class="text-neutral-400 text-sm leading-relaxed mb-5 line-clamp-3">Aprende a dominar ChatGPT, Midjourney y herramientas clave de IA para automatizar tu marketing digital, redacción persuasiva y embudos…</p>
+            <a href="#" class="mt-auto inline-flex items-center justify-center gap-1.5 border border-ink-500 rounded-lg py-2.5 text-sm font-medium text-white hover:bg-ink-700 hover:border-neutral-400 transition-colors">Ver reseña completa <span data-icon="arrowRight"></span></a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article data-category="ia" class="reveal card overflow-hidden flex flex-col" style="transition-delay:80ms">
+          <div class="h-44 relative overflow-hidden bg-gradient-to-br from-amber-900 via-orange-950 to-ink-900 flex items-center justify-center">
+            <div class="absolute inset-0 opacity-25" style="background-image:radial-gradient(circle at 30% 70%, #fbbf24 1px, transparent 1px); background-size:22px 22px;"></div>
+            <span class="text-amber-300/80" data-icon="clapperboard"></span>
+          </div>
+          <div class="p-5 flex flex-col flex-1">
+            <div class="flex items-center justify-between mb-3">
+              <span class="inline-flex items-center px-2.5 py-1 rounded text-xs font-bold uppercase tracking-wide bg-brand-500/15 text-brand-400">IA</span>
+              <span class="inline-flex items-center gap-1 text-sm font-semibold text-brand-400"><span data-icon="star" class="text-brand-500"></span>9.5/10</span>
+            </div>
+            <h3 class="text-white font-bold text-lg leading-snug mb-2 line-clamp-2">Powerclass: Creación de Imágenes y Videos con IA - De…</h3>
+            <p class="text-neutral-400 text-sm leading-relaxed mb-5 line-clamp-3">Domina la creación de imágenes y videos cinematográficos con IA generativa (Gemini, Higgsfield, KlingAI, Claude, Magnific, Grok)….</p>
+            <a href="#" class="mt-auto inline-flex items-center justify-center gap-1.5 border border-ink-500 rounded-lg py-2.5 text-sm font-medium text-white hover:bg-ink-700 hover:border-neutral-400 transition-colors">Ver reseña completa <span data-icon="arrowRight"></span></a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article data-category="afiliados" class="reveal card overflow-hidden flex flex-col" style="transition-delay:160ms">
+          <div class="h-44 relative overflow-hidden bg-gradient-to-br from-teal-950 via-cyan-950 to-ink-900 flex items-center justify-center">
+            <div class="absolute inset-0 opacity-20" style="background-image:linear-gradient(#2dd4bf 1px, transparent 1px), linear-gradient(90deg, #2dd4bf 1px, transparent 1px); background-size:24px 24px;"></div>
+            <span class="text-teal-300/80" data-icon="trendingUp"></span>
+          </div>
+          <div class="p-5 flex flex-col flex-1">
+            <div class="flex items-center justify-between mb-3">
+              <span class="inline-flex items-center px-2.5 py-1 rounded text-xs font-bold uppercase tracking-wide bg-brand-500/15 text-brand-400">AFILIADOS</span>
+              <span class="inline-flex items-center gap-1 text-sm font-semibold text-brand-400"><span data-icon="star" class="text-brand-500"></span>9.2/10</span>
+            </div>
+            <h3 class="text-white font-bold text-lg leading-snug mb-2 line-clamp-2">Marketing de Afiliados desde Cero</h3>
+            <p class="text-neutral-400 text-sm leading-relaxed mb-5 line-clamp-3">Estrategia completa para generar ingresos pasivos con marketing de afiliados. Incluye selección de nichos rentables, embudos automatizados y tráfico orgánico.</p>
+            <a href="#" class="mt-auto inline-flex items-center justify-center gap-1.5 border border-ink-500 rounded-lg py-2.5 text-sm font-medium text-white hover:bg-ink-700 hover:border-neutral-400 transition-colors">Ver reseña completa <span data-icon="arrowRight"></span></a>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article data-category="marketing" class="reveal card overflow-hidden flex flex-col">
+          <div class="h-44 relative overflow-hidden bg-gradient-to-br from-stone-800 via-yellow-950 to-ink-900 flex items-center justify-center">
+            <span class="text-yellow-200/70" data-icon="penTool"></span>
+          </div>
+          <div class="p-5 flex flex-col flex-1">
+            <div class="flex items-center justify-between mb-3">
+              <span class="inline-flex items-center px-2.5 py-1 rounded text-xs font-bold uppercase tracking-wide bg-brand-500/15 text-brand-400">MARKETING</span>
+              <span class="inline-flex items-center gap-1 text-sm font-semibold text-brand-400"><span data-icon="star" class="text-brand-500"></span>8.9/10</span>
+            </div>
+            <h3 class="text-white font-bold text-lg leading-snug mb-2 line-clamp-2">Copywriting que Vende</h3>
+            <p class="text-neutral-400 text-sm leading-relaxed mb-5 line-clamp-3">Domina el arte de escribir textos persuasivos que convierten lectores en clientes. Fórmulas probadas para secuencias de emails, landing pages y anuncios.</p>
+            <a href="#" class="mt-auto inline-flex items-center justify-center gap-1.5 border border-ink-500 rounded-lg py-2.5 text-sm font-medium text-white hover:bg-ink-700 hover:border-neutral-400 transition-colors">Ver reseña completa <span data-icon="arrowRight"></span></a>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article data-category="negocios" class="reveal card overflow-hidden flex flex-col" style="transition-delay:80ms">
+          <div class="h-44 relative overflow-hidden bg-gradient-to-br from-slate-900 via-sky-950 to-ink-900 flex items-center justify-center">
+            <div class="absolute inset-0 opacity-20" style="background-image:linear-gradient(#38bdf8 1px, transparent 1px), linear-gradient(90deg, #38bdf8 1px, transparent 1px); background-size:28px 28px;"></div>
+            <span class="text-sky-300/80" data-icon="barChart"></span>
+          </div>
+          <div class="p-5 flex flex-col flex-1">
+            <div class="flex items-center justify-between mb-3">
+              <span class="inline-flex items-center px-2.5 py-1 rounded text-xs font-bold uppercase tracking-wide bg-brand-500/15 text-brand-400">NEGOCIOS</span>
+              <span class="inline-flex items-center gap-1 text-sm font-semibold text-brand-400"><span data-icon="star" class="text-brand-500"></span>7.8/10</span>
+            </div>
+            <h3 class="text-white font-bold text-lg leading-snug mb-2 line-clamp-2">Negocios Digitales Rentables 2026</h3>
+            <p class="text-neutral-400 text-sm leading-relaxed mb-5 line-clamp-3">Descubre los 12 modelos de negocio digital con mayor proyección y margen de beneficio en 2026. Desde infoproductos hasta micro-SaaS y…</p>
+            <a href="#" class="mt-auto inline-flex items-center justify-center gap-1.5 border border-ink-500 rounded-lg py-2.5 text-sm font-medium text-white hover:bg-ink-700 hover:border-neutral-400 transition-colors">Ver reseña completa <span data-icon="arrowRight"></span></a>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article data-category="marketing" class="reveal card overflow-hidden flex flex-col" style="transition-delay:160ms">
+          <div class="h-44 relative overflow-hidden bg-gradient-to-br from-fuchsia-950 via-rose-950 to-ink-900 flex items-center justify-center">
+            <span class="text-fuchsia-300/80" data-icon="search"></span>
+          </div>
+          <div class="p-5 flex flex-col flex-1">
+            <div class="flex items-center justify-between mb-3">
+              <span class="inline-flex items-center px-2.5 py-1 rounded text-xs font-bold uppercase tracking-wide bg-brand-500/15 text-brand-400">MARKETING</span>
+              <span class="inline-flex items-center gap-1 text-sm font-semibold text-brand-400"><span data-icon="star" class="text-brand-500"></span>9.1/10</span>
+            </div>
+            <h3 class="text-white font-bold text-lg leading-snug mb-2 line-clamp-2">SEO para Afiliados Avanzado</h3>
+            <p class="text-neutral-400 text-sm leading-relaxed mb-5 line-clamp-3">Posiciona tus portales de recomendación en el top 3 de Google. Estrategias avanzadas de intención de búsqueda, enlazado interno y contenidos optimizados.</p>
+            <a href="#" class="mt-auto inline-flex items-center justify-center gap-1.5 border border-ink-500 rounded-lg py-2.5 text-sm font-medium text-white hover:bg-ink-700 hover:border-neutral-400 transition-colors">Ver reseña completa <span data-icon="arrowRight"></span></a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.querySelectorAll("[data-icon]").forEach((el) => {
+      const name = el.dataset.icon;
+      if (Icons[name]) el.innerHTML = Icons[name](el.classList.contains("text-brand-500") && name === "star" ? "w-3.5 h-3.5" : name === "arrowRight" ? "w-4 h-4" : "w-10 h-10");
+    });
+  </script>
+</body>
+</html>

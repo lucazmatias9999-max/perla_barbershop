@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Herramientas — ModoBoom</title>
+  <meta name="description" content="Las mejores herramientas que usamos y recomendamos para hacer crecer tu negocio online." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/output.css" />
+</head>
+<body class="bg-ink-900 antialiased" data-page="herramientas">
+
+  <div id="site-header"></div>
+
+  <main>
+    <section class="px-6 pt-16 pb-10 text-center">
+      <h1 class="reveal text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight">Herramientas para emprendedores</h1>
+      <p class="reveal text-neutral-400 mt-4 max-w-2xl mx-auto" style="transition-delay:100ms">Las mejores herramientas que usamos y recomendamos para hacer crecer tu negocio online</p>
+    </section>
+
+    <section class="px-6 pb-10">
+      <div id="filter-pills" class="max-w-4xl mx-auto flex flex-wrap justify-center gap-3">
+        <button data-filter="todos" class="pill pill-active">Todos</button>
+        <button data-filter="newsletter" class="pill pill-inactive">Newsletter</button>
+        <button data-filter="diseno" class="pill pill-inactive">Diseño</button>
+        <button data-filter="seo" class="pill pill-inactive">SEO</button>
+        <button data-filter="ia" class="pill pill-inactive">IA</button>
+        <button data-filter="email" class="pill pill-inactive">Email Marketing</button>
+        <button data-filter="hosting" class="pill pill-inactive">Hosting</button>
+        <button data-filter="tienda" class="pill pill-inactive">Tienda Online</button>
+      </div>
+    </section>
+
+    <section class="px-6 pb-24">
+      <div id="card-grid" class="max-w-6xl mx-auto grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- cards injected by data below -->
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    const TOOLS = [
+      { name: "Substack", price: "Gratis / 10% comisión", rating: "9.1", desc: "Plataforma todo-en-uno para crear y monetizar tu newsletter. Ideal para emprendedores que quieren construir audiencia.", tag: "Newsletter", cat: "newsletter", from: "#f97316", to: "#7c2d12", initial: "S" },
+      { name: "Beehiiv", price: "Desde $49/mes", rating: "9.3", desc: "Newsletter profesional con herramientas de crecimiento y monetización. Mejor alternativa a Substack para creadores serios.", tag: "Newsletter", cat: "newsletter", from: "#eab308", to: "#713f12", initial: "B" },
+      { name: "Canva Pro", price: "$12.99/mes", rating: "9.5", desc: "Diseña gráficos profesionales sin ser diseñador. Plantillas para redes sociales, presentaciones y más.", tag: "Diseño", cat: "diseno", from: "#38bdf8", to: "#0c4a6e", initial: "C" },
+      { name: "Figma", price: "Gratis / Desde $12/mes", rating: "9.4", desc: "Herramienta de diseño colaborativo. Perfecta para crear mockups, prototipos y diseños web.", tag: "Diseño", cat: "diseno", from: "#a78bfa", to: "#3730a3", initial: "F" },
+      { name: "Ahrefs", price: "Desde $99/mes", rating: "9.6", desc: "Suite completa de SEO. Análisis de keywords, backlinks, competencia y auditorías de sitio.", tag: "SEO", cat: "seo", from: "#fb923c", to: "#7c2d12", initial: "A" },
+      { name: "Semrush", price: "Desde $119.95/mes", rating: "9.2", desc: "Plataforma de marketing digital todo-en-uno. SEO, PPC, contenido y análisis de competencia.", tag: "SEO", cat: "seo", from: "#4ade80", to: "#14532d", initial: "S" },
+      { name: "ChatGPT Plus", price: "$20/mes", rating: "9.7", desc: "Acceso prioritario a GPT-4 y nuevas funciones. Esencial para crear contenido, automatizar tareas y más.", tag: "IA", cat: "ia", from: "#34d399", to: "#064e3b", initial: "C" },
+      { name: "Jasper AI", price: "Desde $49/mes", rating: "8.8", desc: "IA especializada en copywriting y marketing. Crea contenido optimizado para conversión.", tag: "IA", cat: "ia", from: "#f472b6", to: "#831843", initial: "J" },
+      { name: "Midjourney", price: "Desde $10/mes", rating: "9.4", desc: "Genera imágenes profesionales con IA. Ideal para crear contenido visual único para tu marca.", tag: "IA", cat: "ia", from: "#818cf8", to: "#312e81", initial: "M" },
+    ];
+
+    const grid = document.getElementById("card-grid");
+    grid.innerHTML = TOOLS.map((t, i) => `
+      <article data-category="${t.cat}" class="reveal card p-5 flex flex-col" style="transition-delay:${(i % 3) * 80}ms">
+        <div class="flex items-start justify-between mb-1">
+          <div class="flex items-center gap-3">
+            <span class="w-12 h-12 rounded-xl flex items-center justify-center text-white font-extrabold text-lg shrink-0" style="background:linear-gradient(135deg, ${t.from}, ${t.to})">${t.initial}</span>
+            <h3 class="text-white font-bold text-base leading-snug">${t.name}</h3>
+          </div>
+          <span class="inline-flex items-center gap-1 text-sm font-semibold text-brand-400 shrink-0">${Icons.star("w-3.5 h-3.5 text-brand-500")}${t.rating}</span>
+        </div>
+        <p class="text-brand-400 text-sm font-semibold mb-3">${t.price}</p>
+        <p class="text-neutral-400 text-sm leading-relaxed mb-4 flex-1">${t.desc}</p>
+        <span class="inline-flex self-start border border-ink-500 rounded text-xs px-2.5 py-1 text-neutral-300 mb-4">${t.tag}</span>
+        <a href="#" class="btn-primary w-full py-2.5 text-sm">Probar gratis ${Icons.arrowRight("w-4 h-4")}</a>
+      </article>
+    `).join("");
+  </script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre ModoBoom</title>
+  <meta name="description" content="Ayudamos a emprendedores a monetizar online con tácticas probadas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/output.css" />
+</head>
+<body class="bg-ink-900 antialiased" data-page="sobre">
+
+  <div id="site-header"></div>
+
+  <main>
+    <section class="px-6 pt-16 pb-10 text-center">
+      <span class="reveal inline-flex w-14 h-14 rounded-xl bg-brand-500 items-center justify-center text-white mb-6" id="about-icon"></span>
+      <h1 class="reveal text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight" style="transition-delay:80ms">Sobre ModoBoom</h1>
+      <p class="reveal text-neutral-400 mt-4 max-w-xl mx-auto" style="transition-delay:160ms">Ayudamos a emprendedores a monetizar online con tácticas probadas</p>
+    </section>
+
+    <section class="px-6 pb-16">
+      <div class="reveal card max-w-3xl mx-auto p-7 sm:p-10">
+        <h2 class="text-2xl font-bold text-white mb-5">Nuestra historia</h2>
+        <div class="space-y-4 text-neutral-400 leading-relaxed">
+          <p>ModoBoom nació de una frustración: la cantidad de información genérica y teoría sin aplicación práctica que existe en el mundo del emprendimiento online.</p>
+          <p>Después de probar decenas de cursos, herramientas y estrategias, nos dimos cuenta de que lo que realmente funciona es muy diferente de lo que se vende. Muchos cursos prometen resultados rápidos pero entregan solo teoría. Muchas herramientas se promocionan como "esenciales" pero son innecesarias.</p>
+          <p>Decidimos crear ModoBoom para compartir solo lo que realmente funciona. Tácticas probadas, herramientas que usamos nosotros mismos, y reseñas honestas de cursos y productos.</p>
+          <p class="text-white font-semibold">Nuestra promesa: si lo recomendamos, es porque lo hemos probado y funciona.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-6 pb-24">
+      <h2 class="reveal text-2xl sm:text-3xl font-bold text-white text-center mb-10">Nuestros valores</h2>
+      <div class="max-w-5xl mx-auto grid gap-6 md:grid-cols-3">
+
+        <article class="reveal card p-7 text-center">
+          <span class="w-12 h-12 rounded-xl bg-brand-950/70 border border-brand-900/60 flex items-center justify-center text-brand-500 mx-auto mb-4" id="value-icon-1"></span>
+          <h3 class="text-white font-bold mb-2">Contenido accionable</h3>
+          <p class="text-neutral-400 text-sm leading-relaxed">Sin teoría abstracta. Solo tácticas que puedes implementar hoy mismo en tu negocio.</p>
+        </article>
+
+        <article class="reveal card p-7 text-center" style="transition-delay:80ms">
+          <span class="w-12 h-12 rounded-xl bg-brand-950/70 border border-brand-900/60 flex items-center justify-center text-brand-500 mx-auto mb-4" id="value-icon-2"></span>
+          <h3 class="text-white font-bold mb-2">Reseñas honestas</h3>
+          <p class="text-neutral-400 text-sm leading-relaxed">Te decimos la verdad sobre cursos y herramientas, aunque tengamos enlaces de afiliado.</p>
+        </article>
+
+        <article class="reveal card p-7 text-center" style="transition-delay:160ms">
+          <span class="w-12 h-12 rounded-xl bg-brand-950/70 border border-brand-900/60 flex items-center justify-center text-brand-500 mx-auto mb-4" id="value-icon-3"></span>
+          <h3 class="text-white font-bold mb-2">Transparencia total</h3>
+          <p class="text-neutral-400 text-sm leading-relaxed">Siempre indicamos cuando un enlace es de afiliado. Tu confianza es lo primero.</p>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById("about-icon").innerHTML = Icons.zap("w-6 h-6");
+    document.getElementById("value-icon-1").innerHTML = Icons.target("w-5 h-5");
+    document.getElementById("value-icon-2").innerHTML = Icons.heart("w-5 h-5");
+    document.getElementById("value-icon-3").innerHTML = Icons.shield("w-5 h-5");
+  </script>
+</body>
+</html>
